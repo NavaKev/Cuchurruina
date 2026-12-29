@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>¡Feliz Cumpleaños, cuchurrumina!</title>
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      background: #0f172a;
+      color: #f8fafc;
+      margin: 0;
+      padding: 2rem 1rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+    .contenedor {
+      width: 100%;
+      max-width: 800px;
+    }
+    .video-responsive {
+      position: relative;
+      padding-bottom: 56.25%; /* Proporción 16:9 */
+      height: 0;
+      overflow: hidden;
+      border-radius: 12px;
+      margin-top: 1.5rem;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+    }
+    .video-responsive iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="contenedor">
+    <h1>¡Feliz cumpleaños!</h1>
+    <p>Preparé este video con mucho cariño para ti. Ponlo con sonido y disfrútalo.</p>
+      <iframe
+        src="https://drive.google.com/file/d/1mVzlpqKY5axZgiVnSx4AnsuRZCz7oodK/view?usp=drive_link"
+        allow="autoplay; fullscreen">
+      </iframe>
+    </div>
+  </div>
+</body>
+</html>
